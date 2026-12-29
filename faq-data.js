@@ -64,7 +64,7 @@ window.REKALOKA_FAQ = [
   },
   {
     q: ["produk apa saja", "prototipe apa", "aplikasi yang dikembangkan", "product list"],
-    a: "Produk & prototipe:\n• De Yard Club — super-app klub padel\n• Exdex — trading AI\n• Pro Expo — properti + simulasi KPR\n• IniDoc / Klik IniDoc — kesehatan online\n• Coba Jual — marketplace lokasi\n• Smartwatch BMS — tactical / Battle Management System",
+    a: "Produk & prototipe:\n• X-COMM Shadow 4 (baru)\n• De Yard Club — super-app klub padel\n• Exdex — trading AI\n• Pro Expo — properti + simulasi KPR\n• IniDoc / Klik IniDoc — kesehatan online\n• Coba Jual — marketplace lokasi\n• Smartwatch BMS — tactical / Battle Management System",
     tags: ["produk", "prototipe"]
   },
   {
@@ -176,5 +176,10 @@ window.REKALOKA_FAQ = [
     q: ["instagram", "ig", "sosial media", "sosmed", "media sosial", "social media", "akun instagram", "follow"],
     a: "Ikuti kami di Instagram: @rekaloka.id 📸\nhttps://www.instagram.com/rekaloka.id/\n\nUntuk kerjasama, tetap lewat form Kemitraan atau email rekaloka.id@gmail.com.",
     tags: ["instagram", "sosial media", "kontak"]
+  },
+  {
+    q: ["x comm", "xcomm", "x-comm", "shadow 4", "jam terenkripsi", "jam tangan", "komunikasi terenkripsi"],
+    a: "X-COMM Shadow 4 adalah produk baru Rekaloka: komunikasi terenkripsi ujung ke ujung di Samsung Galaxy Watch (Wear OS).\n\n• Chat, pesan suara (maks. 1 menit), telepon\n• Chat grup maks. 10, telepon grup maks. 4\n• Tambah kontak dengan kode 6 digit, tanpa nomor telepon\n• Verifikasi kunci 60 digit + peringatan kunci berubah\n\nPhantom dan Ghost segera hadir. Untuk demo, isi form Kemitraan.",
+    tags: ["x-comm", "produk"]
   }
 ];

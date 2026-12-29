@@ -132,7 +132,7 @@
   "Layanan pemeliharaan, monitoring, dan optimalisasi agar solusi tetap berjalan stabil.":["Maintenance, monitoring and optimization services to keep your solution running stable.","Wartung, Monitoring und Optimierung, damit Ihre Lösung stabil läuft."],
   "Mari bangun fondasi digital yang presisi.":["Let's build a precise digital foundation.","Lassen Sie uns ein präzises digitales Fundament bauen."],
   "Ceritakan kebutuhan Anda — tim Rekaloka akan membantu merancang solusi yang sesuai dengan kondisi lapangan Anda.":["Tell us what you need — the Rekaloka team will help design a solution that fits your real-world conditions.","Schildern Sie uns Ihren Bedarf – das Rekaloka-Team entwirft eine Lösung, die zu Ihren realen Bedingungen passt."],
-  "© 2025 Rekaloka Infra Digital. Semua hak dilindungi.":["© 2025 Rekaloka Infra Digital. All rights reserved.","© 2025 Rekaloka Infra Digital. Alle Rechte vorbehalten."],
+  "© 2026 Rekaloka Infra Digital. Semua hak dilindungi.":["© 2026 Rekaloka Infra Digital. All rights reserved.","© 2026 Rekaloka Infra Digital. Alle Rechte vorbehalten."],
   "Ulasan Pengguna":["User Reviews","Nutzerbewertungen"],
   "Beri penilaian dan masukan Anda tentang layanan Rekaloka.":["Share your rating and feedback about Rekaloka's services.","Teilen Sie Ihre Bewertung und Ihr Feedback zu den Leistungen von Rekaloka."],
   "ulasan)":["reviews)","Bewertungen)"],
@@ -149,6 +149,7 @@
   var LANGS = ['id','en','de'], idx = {en:0, de:1};
   function norm(s){ return s.replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim(); }
   var N = {}; Object.keys(D).forEach(function(k){ N[norm(k)] = D[k]; });
+  var X = window.RK_I18N_EXTRA || {}; Object.keys(X).forEach(function(k){ N[norm(k)] = X[k]; });
   var store = new WeakMap(), attrStore = new WeakMap(), cur = 'id';
   var ATTRS = ['placeholder','aria-label','title','alt'];
 

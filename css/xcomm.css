@@ -1,0 +1,39 @@
+.xcomm{
+  position:relative;min-height:720px;overflow:hidden;
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;
+  align-items:center;padding:120px max(32px,calc((100vw - 1180px)/2));
+  color:#f4f3ef;background:#080a0c;
+}
+.xcomm::before{
+  content:"";position:absolute;inset:0;opacity:.22;
+  background-image:linear-gradient(#fff1 1px,transparent 1px),
+  linear-gradient(90deg,#fff1 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(circle at 70% 50%,#000,transparent 70%);
+}
+.xcomm-noise{position:absolute;inset:0;background:radial-gradient(circle at 75% 50%,#c8a96b33,transparent 30%);pointer-events:none}
+.xcomm-copy,.x-visual{position:relative;z-index:1}
+.x-label{font:600 12px Inter;letter-spacing:.18em;color:#c8a96b}
+.xcomm h2{font:700 clamp(54px,8vw,110px)/.88 "Space Grotesk";margin:22px 0}
+.xcomm h2 em{color:#c8a96b;font-style:normal}
+.x-lead{max-width:420px;color:#aeb3b7;font-size:17px;line-height:1.7}
+.x-features{display:flex;flex-wrap:wrap;gap:9px;margin:30px 0}
+.x-features span{border:1px solid #ffffff24;padding:9px 12px;border-radius:99px;color:#d6d8d9;font-size:12px}
+.x-button{display:inline-block;padding:14px 22px;color:#080a0c;background:#c8a96b;text-decoration:none;font-weight:700}
+.x-button b{margin-left:15px}
+.x-visual{text-align:center;transform:translateY(var(--parallax,0))}
+.x-product{width:min(520px,100%);border-radius:4px;filter:drop-shadow(0 35px 45px #000);transition:transform .5s}
+.x-visual:hover .x-product{transform:scale(1.04) rotate(-2deg)}
+.x-orbit{position:absolute;inset:8%;border:1px solid #c8a96b55;border-radius:50%;animation:xspin 16s linear infinite}
+.orbit-two{inset:18%;border-color:#b8f36b44;animation-duration:22s;animation-direction:reverse}
+.x-status{margin-top:18px;color:#b8f36b;font:11px Inter;letter-spacing:.2em}
+.x-reveal{opacity:0;transform:translateY(30px);transition:.8s ease}
+.x-reveal.visible{opacity:1;transform:none}
+@keyframes xspin{to{transform:rotate(360deg)}}
+@media(max-width:760px){
+  .xcomm{grid-template-columns:1fr;padding:90px 20px;min-height:auto}
+  .xcomm h2{font-size:64px}.x-visual{margin-top:35px}
+}
+@media(prefers-reduced-motion:reduce){
+  .x-orbit{animation:none}.x-reveal{opacity:1;transform:none}
+}
